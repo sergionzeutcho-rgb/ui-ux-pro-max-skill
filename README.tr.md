@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases"><img src="https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue" alt="GitHub Release"></a>
-  <img src="https://img.shields.io/badge/reasoning_rules-194-green?style=for-the-badge" alt="194 Reasoning Rules">
+  <img src="https://img.shields.io/badge/reasoning_rules-195-green?style=for-the-badge" alt="195 Reasoning Rules">
   <img src="https://img.shields.io/badge/UI_styles-80_searchable-purple?style=for-the-badge" alt="80 searchable UI styles">
   <img src="https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.x">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green" alt="License"></a>
@@ -147,9 +147,9 @@ v2.0'ın öne çıkan özelliği **Tasarım Sistemi Üreticisi**: projenizin ger
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
 │  2. ÇOK ALANLI ARAMA (5 paralel arama)                          │
-│     • Ürün türü eşleme (194 kategori)                           │
+│     • Ürün türü eşleme (195 kategori)                           │
 │     • Stil önerileri (80 aranabilir; 51 aktif)                  │
-│     • Renk paleti seçimi (194 palet)                            │
+│     • Renk paleti seçimi (195 palet)                            │
 │     • Açılış sayfası kalıpları (34 kalıp)                       │
 │     • Tipografi eşleştirme (74 yazı tipi kombinasyonu)          │
 └─────────────────────────────────────────────────────────────────┘
@@ -171,7 +171,7 @@ v2.0'ın öne çıkan özelliği **Tasarım Sistemi Üreticisi**: projenizin ger
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### Sektöre özel 194 akıl yürütme kuralı
+### Sektöre özel 195 akıl yürütme kuralı
 
 Akıl yürütme motorunda şu alanlar için özel kurallar var:
 
@@ -197,12 +197,12 @@ Her kural şunları içerir:
 ## Özellikler
 
 - **80 aranabilir UI stili (51 aktif)** - Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native UI ve dahası
-- **194 renk paleti** - 194 ürün türüyle bire bir eşleşen, sektöre özel paletler
+- **195 renk paleti** - 195 ürün türüyle bire bir eşleşen, sektöre özel paletler
 - **74 yazı tipi eşleşmesi** - Google Fonts içe aktarımlarıyla seçilmiş tipografi kombinasyonları
 - **25 grafik türü** - Dashboard ve analiz ekranları için öneriler
 - **22 teknoloji yığını** - React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, HTML+Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, Three.js, JavaFX, WPF, WinUI 3, UWP, Avalonia, Uno Platform
 - **141 UX yönergesi** - En iyi uygulamalar, anti-pattern'ler, erişilebilirlik kuralları, dayanıklı metin yerleşimi, kısa etiketler, iptal edilebilir etkileşimler, web haritaları (kaynak gösterimi, harita erişilebilirliği, koroplet haritalar, açılır pencereler, kümeleme) ve form hatalarını ele alma (düzeltilen hataları temizleme, girilen veriyi koruma, kaydedilmemiş değişiklik uyarıları, geri alma, diyalog odağı). Bkz. [IME uyumlu Enter kısayolları](docs/ime-composition.md).
-- **194 akıl yürütme kuralı** - Sektöre özel tasarım sistemi üretimi (v2.0'da YENİ)
+- **195 akıl yürütme kuralı** - Sektöre özel tasarım sistemi üretimi (v2.0'da YENİ)
 
 ### Dayanıklı metin ve sıkışık UI
 
@@ -246,7 +246,7 @@ Pek çok kullanıcı açık kaynak sürümle premium sürüm arasındaki farkı 
 
 ### 🟢 Basic sürüm (bu repo)
 * **Tamamen açık kaynak:** Bireysel geliştiriciler, hobi amaçlı kullananlar ve standart projeler için ideal.
-* **Temel UI/UX bilgisi:** 80 aranabilir UI stiline (51 aktif), 194 ürün türüne, renk paletlerine ve seçilmiş yazı tipi eşleşmelerine tam erişim.
+* **Temel UI/UX bilgisi:** 80 aranabilir UI stiline (51 aktif), 195 ürün türüne, renk paletlerine ve seçilmiş yazı tipi eşleşmelerine tam erişim.
 * **Akıllı öneriler:** Çok isabetli tasarım eşleştirmesi için yerleşik BM25 arama motoru.
 * **Çoklu platform desteği:** 22 büyük framework için yığına özel yönergeler (React, Vue, Tailwind, iOS, Android vb.).
 * **Tasarım sistemi üretimi:** Size özel UI kurallarını, kalıplarını ve mantığını CLI ile anında üretin.

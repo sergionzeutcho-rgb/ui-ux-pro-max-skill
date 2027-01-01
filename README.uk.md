@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases"><img src="https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue" alt="GitHub Release"></a>
-  <img src="https://img.shields.io/badge/reasoning_rules-194-green?style=for-the-badge" alt="194 Reasoning Rules">
+  <img src="https://img.shields.io/badge/reasoning_rules-195-green?style=for-the-badge" alt="195 Reasoning Rules">
   <img src="https://img.shields.io/badge/UI_styles-80_searchable-purple?style=for-the-badge" alt="80 searchable UI styles">
   <img src="https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.x">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green" alt="License"></a>
@@ -147,9 +147,9 @@
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
 │  2. MULTI-DOMAIN SEARCH (5 parallel searches)                   │
-│     • Product type matching (194 categories)                    │
+│     • Product type matching (195 categories)                    │
 │     • Style recommendations (80 searchable; 51 active)          │
-│     • Color palette selection (194 palettes)                    │
+│     • Color palette selection (195 palettes)                    │
 │     • Landing page patterns (34 patterns)                       │
 │     • Typography pairing (74 font combinations)                 │
 └─────────────────────────────────────────────────────────────────┘
@@ -171,7 +171,7 @@
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### 194 галузеві правила логічного виведення
+### 195 галузеві правила логічного виведення
 
 Рушій логічного виведення містить спеціалізовані правила для таких галузей:
 
@@ -197,12 +197,12 @@
 ## Можливості
 
 - **80 стилів UI з підтримкою пошуку (51 активний)** — Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native UI та інші
-- **194 колірні палітри** — галузеві палітри, узгоджені 1:1 зі 194 типами продуктів
+- **195 колірні палітри** — галузеві палітри, узгоджені 1:1 зі 195 типами продуктів
 - **74 шрифтові пари** — підібрані поєднання типографіки з імпортом Google Fonts
 - **25 типів діаграм** — рекомендації для дашбордів та аналітики
 - **22 технологічні стеки** — React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, HTML+Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, Three.js, JavaFX, WPF, WinUI 3, UWP, Avalonia, Uno Platform
 - **141 UX-настанова** — найкращі практики, антипатерни, правила доступності, стійка верстка тексту, компактні мітки, скасовні взаємодії, вебкарти (атрибуція, доступність карт, хороплети, спливні вікна, кластеризація) та оброблення помилок у формах (очищення виправлених помилок, збереження введених даних, попередження про незбережені зміни, скасування дії, фокус у діалогах). Див. [IME-безпечні скорочення з Enter](docs/ime-composition.md).
-- **194 правила логічного виведення** — галузева генерація дизайн-систем (НОВЕ у v2.0)
+- **195 правила логічного виведення** — галузева генерація дизайн-систем (НОВЕ у v2.0)
 
 ### Стійкий текст і компактний UI
 
@@ -234,7 +234,7 @@
 
 ### 🟢 Базова версія (цей репозиторій)
 * **Повністю відкритий вихідний код:** ідеально підходить для незалежних розробників, ентузіастів і стандартних проєктів.
-* **Базовий UI/UX-інтелект:** повний доступ до 80 стилів UI з підтримкою пошуку (51 активний), 194 типів продуктів, колірних палітр і підібраних шрифтових пар.
+* **Базовий UI/UX-інтелект:** повний доступ до 80 стилів UI з підтримкою пошуку (51 активний), 195 типів продуктів, колірних палітр і підібраних шрифтових пар.
 * **Розумні рекомендації:** вбудований пошуковий рушій BM25 для високоточного підбору дизайн-рішень.
 * **Кросплатформна підтримка:** рекомендації для 22 основних фреймворків і стеків (React, Vue, Tailwind, iOS, Android тощо).
 * **Генерація дизайн-систем:** миттєве створення адаптованих UI-правил, патернів і логіки через CLI.

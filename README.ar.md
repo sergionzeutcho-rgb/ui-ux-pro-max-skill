@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases"><img src="https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue" alt="GitHub Release"></a>
-  <img src="https://img.shields.io/badge/reasoning_rules-194-green?style=for-the-badge" alt="194 Reasoning Rules">
+  <img src="https://img.shields.io/badge/reasoning_rules-195-green?style=for-the-badge" alt="195 Reasoning Rules">
   <img src="https://img.shields.io/badge/UI_styles-80_searchable-purple?style=for-the-badge" alt="80 searchable UI styles">
   <img src="https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.x">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green" alt="License"></a>
@@ -147,9 +147,9 @@
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
 │  2. MULTI-DOMAIN SEARCH (5 parallel searches)                   │
-│     • Product type matching (194 categories)                    │
+│     • Product type matching (195 categories)                    │
 │     • Style recommendations (80 searchable; 51 active)          │
-│     • Color palette selection (194 palettes)                    │
+│     • Color palette selection (195 palettes)                    │
 │     • Landing page patterns (34 patterns)                       │
 │     • Typography pairing (74 font combinations)                 │
 └─────────────────────────────────────────────────────────────────┘
@@ -171,7 +171,7 @@
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### 194 قاعدةً للاستدلال خاصة بالقطاعات
+### 195 قاعدةً للاستدلال خاصة بالقطاعات
 
 يتضمن محرك الاستدلال قواعد متخصصة للقطاعات التالية:
 
@@ -197,12 +197,12 @@
 ## الميزات
 
 - **80 نمطًا قابلًا للبحث (51 نشطًا)** - Glassmorphism و Claymorphism و Minimalism و Brutalism و Neumorphism و Bento Grid والوضع الداكن وواجهات AI-Native وغيرها
-- **194 لوحةً للألوان** - لوحات خاصة بالقطاعات تتطابق تمامًا مع 194 نوع منتج
+- **195 لوحةً للألوان** - لوحات خاصة بالقطاعات تتطابق تمامًا مع 195 نوع منتج
 - **74 زوجًا من الخطوط** - تركيبات طباعية منتقاة مع روابط استيراد Google Fonts
 - **25 نوعًا من الرسوم البيانية** - توصيات للوحات المعلومات والتحليلات
 - **22 تقنيةً مدعومةً** - React و Next.js و Astro و Vue و Nuxt.js و Nuxt UI و Svelte و SwiftUI و React Native و Flutter و HTML+Tailwind و shadcn/ui و Jetpack Compose و Angular و Laravel و Three.js و JavaFX و WPF و WinUI 3 و UWP و Avalonia و Uno Platform
 - **141 إرشادًا لتجربة المستخدم** - أفضل الممارسات والأنماط المضادة وقواعد إمكانية الوصول وتخطيط النص المرن والتسميات المدمجة والتفاعلات القابلة للإلغاء والخرائط على الويب (الإسناد وإمكانية الوصول للخرائط وخرائط التظليل المتدرج (Choropleth) والنوافذ المنبثقة والتجميع) ومعالجة أخطاء النماذج (مسح الأخطاء المصحّحة والاحتفاظ بالمدخلات والتحذير من التغييرات غير المحفوظة والتراجع وتركيز مربعات الحوار). راجع [اختصارات Enter الآمنة مع IME](docs/ime-composition.md).
-- **194 قاعدةً للاستدلال** - توليد نظام تصميم خاص بالقطاع (جديد في الإصدار 2.0)
+- **195 قاعدةً للاستدلال** - توليد نظام تصميم خاص بالقطاع (جديد في الإصدار 2.0)
 
 ### نص مرن وواجهة مدمجة
 
@@ -246,7 +246,7 @@
 
 ### 🟢 النسخة الأساسية (هذا المستودع)
 * **مفتوحة المصدر بالكامل:** مناسبة للمطورين الأفراد والهواة والمشاريع المعتادة.
-* **معرفة UI/UX الأساسية:** وصول كامل إلى 80 نمطًا قابلًا للبحث (51 نشطًا) و194 نوعًا من المنتجات ولوحات ألوان وأزواج خطوط منتقاة.
+* **معرفة UI/UX الأساسية:** وصول كامل إلى 80 نمطًا قابلًا للبحث (51 نشطًا) و195 نوعًا من المنتجات ولوحات ألوان وأزواج خطوط منتقاة.
 * **توصيات ذكية:** محرك بحث BM25 مدمج لمطابقة التصميم بدقة عالية.
 * **دعم متعدد المنصات:** إرشادات خاصة بـ22 إطار عمل رئيسيًا (React و Vue و Tailwind و iOS و Android وغيرها).
 * **توليد نظام التصميم:** توليد فوري لقواعد الواجهة وأنماطها ومنطقها عبر سطر الأوامر.

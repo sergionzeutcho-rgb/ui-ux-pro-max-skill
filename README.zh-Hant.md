@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases"><img src="https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue" alt="GitHub Release"></a>
-  <img src="https://img.shields.io/badge/reasoning_rules-194-green?style=for-the-badge" alt="194 條推理規則">
+  <img src="https://img.shields.io/badge/reasoning_rules-195-green?style=for-the-badge" alt="195 條推理規則">
   <img src="https://img.shields.io/badge/UI_styles-80_searchable-purple?style=for-the-badge" alt="80 種可搜尋的 UI 風格">
   <img src="https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.x">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green" alt="授權"></a>
@@ -140,9 +140,9 @@ v2.0 的主打功能是**設計系統生成器**：這個由 AI 驅動的推理�
   │
   ▼
 2. 領域搜索（5 項並行搜索）
-   • 配對產品類型（194 個類別）
+   • 配對產品類型（195 個類別）
    • 風格建議（80 種可搜尋；51 種啟用中）
-   • 選擇配色（194 套配色方案）
+   • 選擇配色（195 套配色方案）
    • 登陸頁面模式（34 種模式）
    • 字體配搭（74 組字體組合）
   │
@@ -159,7 +159,7 @@ v2.0 的主打功能是**設計系統生成器**：這個由 AI 驅動的推理�
    + 應避免的反模式 + 交付前檢查清單
 ```
 
-### 194 條行業專屬推理規則
+### 195 條行業專屬推理規則
 
 推理引擎涵蓋以下領域的專門規則：
 
@@ -185,12 +185,12 @@ v2.0 的主打功能是**設計系統生成器**：這個由 AI 驅動的推理�
 ## 功能
 
 - **80 種可搜尋的 UI 風格（51 種啟用中）**：玻璃擬態、黏土擬態、極簡主義、粗野主義、新擬態、Bento Grid、深色模式、AI 原生 UI 等
-- **194 套配色方案**：與 194 種產品類型一一對應的行業專屬配色
+- **195 套配色方案**：與 195 種產品類型一一對應的行業專屬配色
 - **74 組字體配搭**：精選字體組合，附 Google Fonts 匯入方式
 - **25 種圖表類型**：適用於儀表板及數據分析的建議
 - **22 種技術棧**：React、Next.js、Astro、Vue、Nuxt.js、Nuxt UI、Svelte、SwiftUI、React Native、Flutter、HTML+Tailwind、shadcn/ui、Jetpack Compose、Angular、Laravel、Three.js、JavaFX、WPF、WinUI 3、UWP、Avalonia、Uno Platform
 - **141 條 UX 指引**：最佳實踐、反模式、無障礙規則、靈活的文字排版、精簡標籤、可取消的互動、網頁地圖（來源標示、地圖無障礙設計、分級統計圖、彈出視窗、標記聚合），以及表單錯誤處理（清除已修正的錯誤、保留輸入內容、未儲存變更提示、復原、對話框焦點管理）。參閱[IME 安全 Enter 快捷鍵指南](docs/ime-composition.md)。
-- **194 條推理規則**：按行業生成設計系統（v2.0 新增）
+- **195 條推理規則**：按行業生成設計系統（v2.0 新增）
 
 ### 靈活的文字排版與精簡 UI
 
@@ -222,7 +222,7 @@ v2.0 的主打功能是**設計系統生成器**：這個由 AI 驅動的推理�
 
 ### 🟢 基本版（本儲存庫）
 * **完全開源：** 適合獨立開發者、愛好者及一般項目。
-* **核心 UI/UX 設計能力：** 完整提供 80 種可搜尋的 UI 風格（51 種啟用中）、194 種產品類型、配色方案及精選字體配搭。
+* **核心 UI/UX 設計能力：** 完整提供 80 種可搜尋的 UI 風格（51 種啟用中）、195 種產品類型、配色方案及精選字體配搭。
 * **智能建議：** 內置 BM25 搜尋引擎，精準配對設計。
 * **跨平台支援：** 為 22 種主流框架及平台（React、Vue、Tailwind、iOS、Android 等）提供專屬指引。
 * **設計系統生成：** 透過 CLI 即時生成切合需要的 UI 規則、模式及邏輯。

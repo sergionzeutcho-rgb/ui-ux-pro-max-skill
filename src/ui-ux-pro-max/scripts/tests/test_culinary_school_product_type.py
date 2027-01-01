@@ -6,7 +6,7 @@ import unittest
 
 SCRIPTS = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SCRIPTS))
-from core import search  # noqa: E402
+from core import detect_domain, search  # noqa: E402
 from design_system import DesignSystemGenerator  # noqa: E402
 
 SCHOOL = "Premium Culinary School"
@@ -45,6 +45,7 @@ class TestCulinarySchoolProductType(unittest.TestCase):
             with self.subTest(query=query):
                 result = search(query, domain="product", max_results=3)
                 self.assertEqual(SCHOOL, result["results"][0]["Product Type"])
+                self.assertEqual("product", detect_domain(query))
 
     def test_neighbour_queries_keep_their_product_type(self):
         for query, product in NEIGHBOUR_QUERIES.items():

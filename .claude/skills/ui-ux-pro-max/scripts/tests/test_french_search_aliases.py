@@ -77,8 +77,7 @@ class TestFrenchProductSearchAliases(unittest.TestCase):
             ("réseau social", "reseau social"),
         ]:
             with self.subTest(query=plain):
-                self.assertIsNotNone(_top_product(plain))
-                self.assertEqual(_top_product(plain), _top_product(accented))
+                self.assertEqual(_top_product(plain), PRODUCT_QUERIES[accented])
 
     def test_every_accented_alias_has_an_unaccented_twin(self):
         # Left out on purpose: without its accent the word is already English.
@@ -92,15 +91,22 @@ class TestFrenchProductSearchAliases(unittest.TestCase):
 
     def test_curly_apostrophes_match_straight_ones(self):
         for query in ("cabinet d'avocats", "chambre d'hôtes", "offres d'emploi"):
+            for spelling in (query, query.replace("'", "\u2019")):
+                with self.subTest(query=spelling):
+                    self.assertEqual(_normalize(spelling), _SYNONYMS[query])
+
+    def test_food_words_keep_their_recipe_meaning(self):
+        for query in ("recette", "recette d'avocat", "recettes à l'avocat", "recette de pâtisserie"):
             with self.subTest(query=query):
-                self.assertEqual(_normalize(query.replace("'", "\u2019")), _normalize(query))
+                self.assertEqual(_top_product(query), "Recipe & Cooking App")
 
     def test_full_sentences_and_auto_domain_routing(self):
         self.assertEqual(_top_product("école de cuisine en ligne haut de gamme"), "Premium Culinary School")
         self.assertEqual(_top_product("site pour une boulangerie"), "Bakery/Cafe")
         self.assertEqual(_top_product("boutique en ligne de vêtements"), "E-commerce")
-        self.assertEqual(detect_domain("boutique en ligne"), "product")
-        self.assertEqual(detect_domain("agence immobilière"), "product")
+        for query in PRODUCT_QUERIES:
+            with self.subTest(query=query):
+                self.assertEqual(detect_domain(query), "product")
 
     def test_words_with_another_meaning_in_english_are_not_rewritten(self):
         for word in ("boutique", "assurance", "formation", "mode", "voyage", "hotel", "reservation", "education", "cuisine"):

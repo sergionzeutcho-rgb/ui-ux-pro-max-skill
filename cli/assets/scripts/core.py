@@ -484,6 +484,18 @@ _SYNONYMS = {
     "recettes de cuisine": "recipe cooking cookbook",
     "recette de cuisine": "recipe cooking cookbook",
     "recettes": "recipe cooking cookbook",
+    # "avocat" is also an avocado and "pâtisserie" also means pastry-making.
+    "recettes de pâtisserie": "recipe cooking cookbook",
+    "recette de pâtisserie": "recipe cooking cookbook",
+    "recettes de patisserie": "recipe cooking cookbook",
+    "recette de patisserie": "recipe cooking cookbook",
+    "recettes d'avocat": "recipe cooking cookbook",
+    "recette d'avocat": "recipe cooking cookbook",
+    "recettes à l'avocat": "recipe cooking cookbook",
+    "recettes a l'avocat": "recipe cooking cookbook",
+    "recette à l'avocat": "recipe cooking cookbook",
+    "recette a l'avocat": "recipe cooking cookbook",
+    "recette": "recipe cooking cookbook",
     "boulangerie": "bakery cafe",
     "pâtisserie": "bakery cafe",
     "patisserie": "bakery cafe",
@@ -990,7 +1002,9 @@ def _load_product_keywords():
     seed = ["saas", "ecommerce", "fintech", "healthcare", "gaming", "portfolio",
             "crypto", "fitness", "marketplace", "banking", "cybersecurity",
             "education", "travel", "restaurant", "real estate", "social media",
-            "beauty", "spa", "salon", "wellness", "booking"]
+            "beauty", "spa", "salon", "wellness", "booking", "culinary", "cooking",
+            "pastry", "recipe", "bakery", "pharmacy", "law firm", "insurance",
+            "invoice", "inventory", "chatbot"]
     filepath = DATA_DIR / CSV_CONFIG["product"]["file"]
     if not filepath.exists():
         return seed
